@@ -6,8 +6,8 @@ Welcome to the **Mailbox Migration & Protocol Engineering Wiki** for [`mail2mail
 
 - **Repository:** <https://github.com/TitanHold/mail2mail>
 - **Ecosystem Hub:** <https://guap.ca/mail2mail/> (part of the GUAP ecosystem)
-- **Version & Runtime:** `mail2mail v2.3.0 | Python 3.9+ | MIT`
-- **CI, Security & Releases:** Cross-platform `.github/workflows/ci.yml`, automated CodeQL static analysis (`.github/workflows/codeql.yml` covering Python and GitHub Actions), and GUAP Policy G10 (`YYYY.MM.DD-<h4 >`) releases (`.github/workflows/release.yml`).
+- **Version & Runtime:** `mail2mail v2.3.0 | Python 3.10+ | MIT`
+- **CI, Security & Releases:** Cross-platform `.github/workflows/ci.yml`, automated CodeQL static analysis (`.github/workflows/codeql.yml` covering Python and GitHub Actions), and GUAP Policy G10 (`YYYY.MM.DD-<hash4>`) releases (`.github/workflows/release.yml`).
 
 ---
 
