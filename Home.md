@@ -10,6 +10,8 @@ Welcome to the **Mailbox Migration & Protocol Architecture Wiki** for [`mail2mai
 - **Version & Runtime:** `mail2mail v2.3.0 | Python 3.10+ | MIT`
 - **CI, Security & Releases:** Cross-platform `.github/workflows/ci.yml`, automated CodeQL static analysis (`.github/workflows/codeql.yml` covering Python and GitHub Actions), and GUAP Policy G10 (`YYYY.MM.DD-<hash4>`) releases (`.github/workflows/release.yml`).
 
+> **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
+
 ---
 
 ## 📚 Table of Contents
