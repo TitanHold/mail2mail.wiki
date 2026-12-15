@@ -1,8 +1,9 @@
-# Mailbox Migration & Protocol Engineering Wiki (`mail2mail`)
+# Mailbox Migration & Protocol Architecture Wiki (`mail2mail`)
 
+> [!WARNING]
 > **Status: Active Development — Not Ready for Public Use.** This project is under active pre-release development; APIs, CLI flags, schemas, and packaging may change without notice.
 
-Welcome to the **Mailbox Migration & Protocol Engineering Wiki** for [`mail2mail`](https://github.com/TitanHold/mail2mail) (and its pure-Rust companion [`mail2rust`](https://github.com/TitanHold/mail2rust)). This knowledge base provides comprehensive technical documentation on email protocols, server-side throttling behaviors, public provider rate limits, dedicated export endpoints, forensic auditing, and internal binary specifications.
+Welcome to the **Mailbox Migration & Protocol Architecture Wiki** for [`mail2mail`](https://github.com/TitanHold/mail2mail) (and its pure-Rust companion [`mail2rust`](https://github.com/TitanHold/mail2rust)). This knowledge base provides comprehensive technical documentation on email protocols, server-side throttling behaviors, public provider rate limits, dedicated export endpoints, forensic auditing, and internal binary specifications.
 
 - **Repository:** <https://github.com/TitanHold/mail2mail>
 - **Ecosystem Hub:** <https://guap.ca/mail2mail/> (part of the GUAP ecosystem)
@@ -23,7 +24,7 @@ Welcome to the **Mailbox Migration & Protocol Engineering Wiki** for [`mail2mail
 * **[JMAP Protocol Specification](JMAP-Protocol-Specification)**: Overview of RFC 8620 (JMAP Core) and RFC 8621 (JMAP Mail) and why JMAP is vastly superior to IMAP for high-volume exports.
 * **[Model Context Protocol (MCP)](Model-Context-Protocol-MCP)**: Policy-gated JSON-RPC 2.0 `stdio` MCP tool server (`mail2mcp.py`, `8` total tools: `4` read-only + `4` mutating, default `ReadOnlyOnly` `-32003`, stdlib schema validation, and `guap/rollback` output cleanup) for Claude Desktop, Cursor, and Google Antigravity.
 
-### 3. Engineering & Client Tuning
+### 3. Internals & Client Tuning
 * **[Migration Best Practices & Tuning](Migration-Best-Practices-and-Tuning)**: Algorithmic mitigation strategies, adaptive exponential backoff, concurrency clamping, UID range paging, and non-destructive inspection (`BODY.PEEK[]`).
 * **[Cross-Engine Compatibility & Checkpoints](Cross-Engine-Compatibility-and-Checkpoints)**: The decoupled interoperability contract, JSON checkpoints, SQLite WAL state cache, and test harness parity between Python and Rust.
 
