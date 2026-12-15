@@ -12,6 +12,12 @@ Welcome to the **Mailbox Migration & Protocol Architecture Wiki** for [`mail2mai
 
 > **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
 
+<!-- GUAP-ALPHA-START -->
+## v1 Alpha Pre-Release
+
+- **Initial v1 Alpha Release (`2026.12.15-cd00`)**: [Mail2Mail v1 Alpha (2026.12.15-cd00)](https://github.com/TitanHold/mail2mail/releases/tag/2026.12.15-cd00) *(Windows `x86_64` and Linux `x86_64`; macOS not currently supported)*.
+<!-- GUAP-ALPHA-END -->
+
 ---
 
 ## 📚 Table of Contents
